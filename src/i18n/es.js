@@ -11,8 +11,9 @@ export const es = {
   "nav.projects": "Proyectos",
   "nav.life": "Vida",
   "nav.contact": "Contacto",
-  "hero.eyebrow": "Ingeniero full-stack con IA",
-  "hero.tagline": "Diseño el sistema, dirijo a los agentes y verifico lo que sale.",
+  "hero.eyebrow": "Ingeniero full-stack · Arquitectura de producto e IA",
+  "hero.tagline":
+    "Diseño la arquitectura del producto, construyo de punta a punta y verifico lo que sale a producción.",
   "hero.ctaWork": "Mira cómo trabajo",
   "hero.ctaCv": "Descarga mi CV",
   "about.title": 'Escribía cada línea a mano. Ahora <span class="hl">dirijo a los agentes.</span>',
@@ -51,7 +52,7 @@ export const es = {
     "Un marketplace de plugins: un comando le da a cada dev las mismas skills, herramientas y reglas.",
   "agents.builder.title": "Páginas sin un desarrollador",
   "agents.builder.text":
-    "El equipo de producto crea páginas con IA: borradores, versiones y confirmación antes de publicar.",
+    "El equipo de producto crea páginas con IA: borradores, versiones y confirmación antes de publicar. De ~5 min a 1–2 min por landing.",
   "work.title": 'Mi <span class="hl">trabajo de día</span>',
   "work.list.lead": "Líder técnico, de cero a producción",
   "work.list.site": "Migré un sitio SSR a un backend nuevo",
@@ -76,13 +77,21 @@ export const es = {
     "Dos formas de responder preguntas sobre documentos, comparadas por costo, velocidad y calidad.",
   "projects.title": 'Hecho <span class="hl">fuera de horario</span>',
   "projects.gymapp.title": "gymapp",
-  "projects.gymapp.line": "Una app de gimnasios para miembros, coaches y admins.",
+  "projects.gymapp.line": "SaaS de gimnasios multi-rol: web en producción y prototipo móvil.",
   "projects.gymapp.text":
-    "Una app para gimnasios con reglas por rol: admin, coach y miembro. Hecha con spec primero; cualquier rama va a QA en un clic, producción solo por tag de versión.",
+    "SaaS para gimnasios con reglas por rol (admin, coach, miembro), Web Push, catálogo con fotos, reclamo de gimnasio y agentes de Playwright para E2E. Prototipo móvil en Kotlin y Compose Multiplatform. Despliegue en QA en un clic y producción solo por tag de versión.",
+  "projects.rinconada.title": "La Rinconada de Ceci",
+  "projects.rinconada.line": "PWA offline-first de fiado digital para tienda de barrio.",
+  "projects.rinconada.text":
+    "App en producción (SvelteKit 3 SPA + PocketBase/SQLite) para fiado digital, abonos, escáner con cámara y exportación CSV. Funciona sin internet con sincronización sin duplicados, en un solo contenedor Docker y con respaldos diarios a Google Drive.",
+  "projects.context.title": "Universal Context",
+  "projects.context.line": "Memoria compartida e interoperable entre agentes vía MCP.",
+  "projects.context.text":
+    "Hub experimental (v0.1.0) que conecta Codex local (SQLite-vec) y Hermes en el VPS mediante MCP, con sincronización híbrida bidireccional programada y separación estricta entre contextos.",
   "projects.cloud.title": "Mi propia nube",
-  "projects.cloud.line": "Un servidor que corre todas mis apps.",
+  "projects.cloud.line": "Plataforma self-hosted con observabilidad y respaldos.",
   "projects.cloud.text":
-    "Un servidor para todo lo que hago: despliegues desde GitHub, HTTPS, bases compartidas, monitoreo y alertas por Telegram. Listo en dos días, sin experiencia previa en DevOps.",
+    "VPS con Coolify, HTTPS, despliegues desde GitHub, bases compartidas, GlitchTip para errores, monitoreo con Beszel y alertas por Telegram. Respaldos diarios automáticos a Google Drive y operación vía MCP oficial de Coolify.",
   "projects.agent.title": "Mi propio agente de IA",
   "projects.agent.line": "Vive en mi servidor y me habla por Telegram.",
   "projects.agent.text":
@@ -91,7 +100,7 @@ export const es = {
   "projects.music.text":
     "Una API y un frontend viejos, actualizados y mudados de hosting pago a mi propio servidor.",
   "projects.room.title": "Este cuarto",
-  "projects.room.line": "Luces que siguen el ritmo real de la canción.",
+  "projects.room.line": "Cuarto 3D modular (~180 kB JS) con luces al ritmo real de la música.",
   "life.title": 'Lejos del <span class="hl">teclado</span>',
   "life.bachata.title": "Bachata",
   "life.bachata.text": "Sentirla, no contarla.",
@@ -109,7 +118,11 @@ export const es = {
   "links.github.title": "GitHub",
   "links.github.text": "Mi código y experimentos",
   "links.gymapp.title": "gymapp",
-  "links.gymapp.text": "Una app para gestionar gimnasios, en pruebas",
+  "links.gymapp.text": "SaaS de gestión de gimnasios (en pruebas)",
+  "links.rinconada.title": "La Rinconada de Ceci",
+  "links.rinconada.text": "PWA offline-first de fiado digital en producción",
+  "links.universalContext.title": "Universal Context",
+  "links.universalContext.text": "Memoria compartida entre agentes vía MCP",
   "links.privateGroup": "Privado, requiere login",
   "links.coolify.title": "Coolify",
   "links.coolify.text": "Donde despliego mis apps",
@@ -127,11 +140,11 @@ export const es = {
   "cv.download": "Descargar PDF",
   "cv.downloadHint": "Abre la ventana de impresión del navegador. Elige «Guardar como PDF».",
   "cv.back": "Volver al cuarto",
-  "cv.role": "Ingeniero de software full-stack · IA aplicada",
+  "cv.role": "Ingeniero de software full-stack · Arquitectura de producto e IA aplicada",
   "cv.summary1":
-    "Ingeniero de software full-stack con más de 6 años construyendo y manteniendo aplicaciones web en producción con Angular, Node.js, Java y Go.",
+    "Ingeniero de software full-stack con más de 6 años diseñando, construyendo y operando productos web en producción de punta a punta: frontend (Angular SSR, Next.js, SvelteKit), backend (Node.js, Go, Java/Spring Boot), bases de datos (PostgreSQL, MongoDB, Redis, SQLite) e infraestructura (Docker, Kubernetes, Coolify, CI/CD).",
   "cv.summary2":
-    "Hoy uso agentes de IA para entregar más rápido: yo defino el diseño y las reglas, reviso cada cambio y respondo por lo que sale a producción.",
+    "Enfocado en arquitectura de producto, confiabilidad y velocidad de entrega: defino especificaciones, límites y observabilidad, y uso agentes de IA como multiplicador manteniendo siempre la revisión técnica y la responsabilidad en producción.",
   "cv.summaryLabel": "Perfil",
   "cv.experienceLabel": "Experiencia",
   "cv.jobTitle": "Desarrollador full-stack senior · Equipo de growth",
